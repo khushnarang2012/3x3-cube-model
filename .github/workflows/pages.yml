@@ -1,4 +1,4 @@
-name: Deploy Cube Club to GitHub Pages
+name: Deploy Maths Week to GitHub Pages
 on:
   push:
     branches: [main]
